@@ -1,0 +1,1565 @@
+{
+  "type": "FeatureCollection",
+  "name": "hillside_scaled_diverse_buildings",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32650"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m1_apt_3f",
+        "height": 10.5,
+        "floors": 3,
+        "podium_floors": 0,
+        "landuse": "R2",
+        "building_type": "residential",
+        "style_preset": "warm_limestone_culture",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "enable_podium": false,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "historic_street",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_stone_limestone"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352350.83,
+              3456478.89
+            ],
+            [
+              352363.79,
+              3456478.89
+            ],
+            [
+              352363.79,
+              3456457.27
+            ],
+            [
+              352350.83,
+              3456457.27
+            ],
+            [
+              352350.83,
+              3456478.89
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m2_hotel_4f",
+        "height": 15.2,
+        "floors": 4,
+        "podium_floors": 1,
+        "landuse": "C1",
+        "building_type": "public",
+        "style_preset": "historic_brick",
+        "entrance_side": "S",
+        "roof_type": "pitched_gable",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "hotel",
+        "facade_preset": "hk_neon_street",
+        "facade_density": "high",
+        "design_attrs": {
+          "facade_material": "mat_stone_limestone"
+        },
+        "custom_sign_texts": [
+          "山城茶居",
+          "霓虹冰室",
+          "半島旅館",
+          "夜市老街"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352384.8,
+              3456447.57
+            ],
+            [
+              352396.89,
+              3456459.65
+            ],
+            [
+              352416.55,
+              3456439.99
+            ],
+            [
+              352404.45,
+              3456427.92
+            ],
+            [
+              352384.8,
+              3456447.57
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m3_villa_dormer_3f",
+        "height": 9.9,
+        "floors": 3,
+        "podium_floors": 0,
+        "landuse": "R1",
+        "building_type": "residential",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "pitched_dormer",
+        "enable_podium": false,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "historic_street",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_stone_limestone"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352346.49,
+              3456445.03
+            ],
+            [
+              352367.37,
+              3456445.03
+            ],
+            [
+              352367.37,
+              3456427.75
+            ],
+            [
+              352346.49,
+              3456427.75
+            ],
+            [
+              352346.49,
+              3456445.03
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m4_festive_rd_4f",
+        "height": 16.0,
+        "floors": 4,
+        "podium_floors": 1,
+        "landuse": "C2",
+        "building_type": "public",
+        "style_preset": "warm_limestone_culture",
+        "entrance_side": "S",
+        "roof_type": "villa_open_terrace",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "rd_public",
+        "facade_preset": "festive_luxury",
+        "facade_density": "medium",
+        "design_attrs": {
+          "facade_material": "mat_stone_limestone"
+        },
+        "custom_crown_text": "HILLSIDE ATELIER"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352347.48,
+              3456407.74
+            ],
+            [
+              352363.63,
+              3456414.04
+            ],
+            [
+              352373.1,
+              3456389.81
+            ],
+            [
+              352356.97,
+              3456383.51
+            ],
+            [
+              352347.48,
+              3456407.74
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m5_gallery_3f",
+        "height": 11.4,
+        "floors": 3,
+        "podium_floors": 1,
+        "landuse": "H1",
+        "building_type": "public",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "hipped_classic",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "hotel",
+        "facade_preset": "historic_street",
+        "facade_density": "medium",
+        "design_attrs": {
+          "facade_material": "mat_stone_limestone",
+          "corridor_depth_m": 2.2,
+          "corridor_sides": [
+            "S",
+            "E"
+          ],
+          "corridor_column_spacing_m": 3.6,
+          "corridor_railing": true,
+          "corridor_open_ends": true
+        },
+        "prompt": "3层退进式双侧回廊历史商业建筑，一层骑楼外廊与二层观景廊道"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352394.01,
+              3456403.99
+            ],
+            [
+              352411.29,
+              3456403.99
+            ],
+            [
+              352411.29,
+              3456378.07
+            ],
+            [
+              352394.01,
+              3456378.07
+            ],
+            [
+              352394.01,
+              3456403.99
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m6_res_retail_5f",
+        "height": 17.5,
+        "floors": 5,
+        "podium_floors": 1,
+        "landuse": "R2",
+        "building_type": "residential",
+        "style_preset": "warm_limestone_culture",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "commercial_mall",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_stone_limestone"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352343.61,
+              3456349.27
+            ],
+            [
+              352343.61,
+              3456377.35
+            ],
+            [
+              352360.91,
+              3456377.35
+            ],
+            [
+              352360.91,
+              3456349.27
+            ],
+            [
+              352343.61,
+              3456349.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m7_zoned_step",
+        "bldg_id": "mag_m7_zoned_step",
+        "zone_id": "low_podium_zone",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 10.5,
+        "floors": 3,
+        "podium_floors": 2,
+        "landuse": "C2",
+        "building_type": "public",
+        "style_preset": "warm_limestone_culture",
+        "entrance_side": "S",
+        "roof_type": "villa_open_terrace",
+        "podium_mode": "retail_strip",
+        "interior_typology": "rd_public",
+        "facade_preset": "festive_luxury",
+        "facade_density": "medium",
+        "custom_crown_text": "TERRACE HALL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352300.07,
+              3456284.11
+            ],
+            [
+              352347.57,
+              3456284.11
+            ],
+            [
+              352347.57,
+              3456317.37
+            ],
+            [
+              352300.07,
+              3456317.37
+            ],
+            [
+              352300.07,
+              3456284.11
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m7_zoned_step",
+        "bldg_id": "mag_m7_zoned_step",
+        "zone_id": "high_wing_zone",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 18.0,
+        "floors": 5,
+        "podium_floors": 2,
+        "landuse": "C2",
+        "building_type": "public",
+        "style_preset": "warm_limestone_culture",
+        "entrance_side": "S",
+        "roof_type": "flat_modern"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352314.32,
+              3456303.51
+            ],
+            [
+              352347.57,
+              3456303.51
+            ],
+            [
+              352347.57,
+              3456339.55
+            ],
+            [
+              352314.32,
+              3456339.55
+            ],
+            [
+              352314.32,
+              3456303.51
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m8_office_corp_5f",
+        "height": 20.0,
+        "floors": 5,
+        "podium_floors": 1,
+        "landuse": "B1",
+        "building_type": "public",
+        "style_preset": "sunny_modern_cbd",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "office",
+        "facade_preset": "corporate_landmark",
+        "facade_density": "medium",
+        "design_attrs": {
+          "facade_material": "mat_stone_limestone"
+        },
+        "custom_crown_text": "SUMMIT CORP"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352266.09,
+              3456276.05
+            ],
+            [
+              352292.24,
+              3456286.51
+            ],
+            [
+              352298.68,
+              3456270.42
+            ],
+            [
+              352272.53,
+              3456259.96
+            ],
+            [
+              352266.09,
+              3456276.05
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m9_cafe_house_2f",
+        "height": 7.6,
+        "floors": 2,
+        "podium_floors": 1,
+        "landuse": "H1",
+        "building_type": "public",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "pitched_gable",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "rd_public",
+        "facade_preset": "historic_street",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_stone_limestone"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352241.44,
+              3456265.45
+            ],
+            [
+              352260.11,
+              3456271.03
+            ],
+            [
+              352264.47,
+              3456256.52
+            ],
+            [
+              352245.8,
+              3456250.94
+            ],
+            [
+              352241.44,
+              3456265.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m10_skybridge_pair",
+        "bldg_id": "mag_m10_skybridge_pair",
+        "zone_id": "west_hotel",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 19.0,
+        "floors": 5,
+        "podium_floors": 1,
+        "landuse": "C1",
+        "building_type": "public",
+        "style_preset": "clean_industrial",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "podium_mode": "retail_strip",
+        "interior_typology": "hotel",
+        "facade_preset": "hk_neon_street",
+        "facade_density": "medium",
+        "custom_sign_texts": [
+          "天橋酒家",
+          "雲廊軒"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352213.8,
+              3456200.0
+            ],
+            [
+              352225.69,
+              3456200.0
+            ],
+            [
+              352225.69,
+              3456247.57
+            ],
+            [
+              352213.8,
+              3456247.57
+            ],
+            [
+              352213.8,
+              3456200.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m10_skybridge_pair",
+        "bldg_id": "mag_m10_skybridge_pair",
+        "zone_id": "east_hotel",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 15.2,
+        "floors": 4,
+        "podium_floors": 1,
+        "landuse": "C1",
+        "building_type": "public",
+        "style_preset": "clean_industrial",
+        "entrance_side": "S",
+        "roof_type": "flat_modern"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352234.05,
+              3456200.0
+            ],
+            [
+              352245.94,
+              3456200.0
+            ],
+            [
+              352245.94,
+              3456247.57
+            ],
+            [
+              352234.05,
+              3456247.57
+            ],
+            [
+              352234.05,
+              3456200.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "mag_m10_skybridge_pair",
+        "bldg_id": "mag_m10_skybridge_pair",
+        "zone_id": "hotel_skybridge",
+        "zone_kind": "skybridge",
+        "base_z": 7.6,
+        "height": 11.4,
+        "floors": 1,
+        "landuse": "C1",
+        "building_type": "public",
+        "style_preset": "clean_industrial",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "zone_color": "#B8CFE0"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352225.19,
+              3456213.32
+            ],
+            [
+              352234.55,
+              3456213.32
+            ],
+            [
+              352234.55,
+              3456232.35
+            ],
+            [
+              352225.19,
+              3456232.35
+            ],
+            [
+              352225.19,
+              3456213.32
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b1_porch_villa_2f",
+        "height": 7.2,
+        "floors": 2,
+        "podium_floors": 0,
+        "landuse": "R1",
+        "building_type": "residential",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "pitched_gable",
+        "enable_podium": false,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "historic_street",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_brick_red",
+          "corridor_depth_m": 2.0,
+          "corridor_sides": [
+            "main"
+          ],
+          "corridor_column_spacing_m": 3.4,
+          "corridor_railing": true,
+          "corridor_open_ends": true
+        },
+        "prompt": "2层带前门廊砖石坡屋顶别墅，南向开敞门廊与木质栏杆"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352262.09,
+              3456433.51
+            ],
+            [
+              352269.11,
+              3456449.88
+            ],
+            [
+              352293.37,
+              3456439.49
+            ],
+            [
+              352286.35,
+              3456423.15
+            ],
+            [
+              352262.09,
+              3456433.51
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b2_villa_hip_2f",
+        "height": 7.2,
+        "floors": 2,
+        "podium_floors": 0,
+        "landuse": "R1",
+        "building_type": "residential",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "hipped_classic",
+        "enable_podium": false,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "historic_street",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_brick_red"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352299.51,
+              3456420.99
+            ],
+            [
+              352306.51,
+              3456437.35
+            ],
+            [
+              352330.78,
+              3456426.94
+            ],
+            [
+              352323.78,
+              3456410.6
+            ],
+            [
+              352299.51,
+              3456420.99
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b3_villa_terrace_3f",
+        "height": 10.5,
+        "floors": 3,
+        "podium_floors": 0,
+        "landuse": "R1",
+        "building_type": "residential",
+        "style_preset": "warm_limestone_culture",
+        "entrance_side": "S",
+        "roof_type": "villa_open_terrace",
+        "enable_podium": false,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "festive_luxury",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_brick_red"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352302.28,
+              3456393.37
+            ],
+            [
+              352318.57,
+              3456399.42
+            ],
+            [
+              352327.75,
+              3456374.64
+            ],
+            [
+              352311.46,
+              3456368.59
+            ],
+            [
+              352302.28,
+              3456393.37
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b4_zoned_courtyard",
+        "bldg_id": "blu_b4_zoned_courtyard",
+        "zone_id": "left_wing",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 14.0,
+        "floors": 4,
+        "podium_floors": 1,
+        "landuse": "R2",
+        "building_type": "residential",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "pitched_gable",
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "historic_street",
+        "facade_density": "low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352261.62,
+              3456337.12
+            ],
+            [
+              352275.0,
+              3456337.12
+            ],
+            [
+              352275.0,
+              3456377.26
+            ],
+            [
+              352261.62,
+              3456377.26
+            ],
+            [
+              352261.62,
+              3456337.12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b4_zoned_courtyard",
+        "bldg_id": "blu_b4_zoned_courtyard",
+        "zone_id": "mid_corridor",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 7.6,
+        "floors": 2,
+        "podium_floors": 1,
+        "landuse": "R2",
+        "building_type": "residential",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "flat_modern"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352275.0,
+              3456337.12
+            ],
+            [
+              352288.38,
+              3456337.12
+            ],
+            [
+              352288.38,
+              3456355.18
+            ],
+            [
+              352275.0,
+              3456355.18
+            ],
+            [
+              352275.0,
+              3456337.12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b4_zoned_courtyard",
+        "bldg_id": "blu_b4_zoned_courtyard",
+        "zone_id": "right_wing",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 17.5,
+        "floors": 5,
+        "podium_floors": 1,
+        "landuse": "R2",
+        "building_type": "residential",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "hipped_classic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352288.38,
+              3456337.12
+            ],
+            [
+              352301.76,
+              3456337.12
+            ],
+            [
+              352301.76,
+              3456377.26
+            ],
+            [
+              352288.38,
+              3456377.26
+            ],
+            [
+              352288.38,
+              3456337.12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b5_apt_4f",
+        "height": 13.8,
+        "floors": 4,
+        "podium_floors": 1,
+        "landuse": "R2",
+        "building_type": "residential",
+        "style_preset": "warm_limestone_culture",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "commercial_mall",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_brick_red"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352232.1,
+              3456326.23
+            ],
+            [
+              352252.17,
+              3456346.32
+            ],
+            [
+              352263.96,
+              3456334.51
+            ],
+            [
+              352243.89,
+              3456314.43
+            ],
+            [
+              352232.1,
+              3456326.23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b6_veranda_3f",
+        "height": 10.2,
+        "floors": 3,
+        "podium_floors": 0,
+        "landuse": "R1",
+        "building_type": "residential",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "pitched_dormer",
+        "enable_podium": false,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "historic_street",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_brick_red",
+          "corridor_depth_m": 2.1,
+          "corridor_sides": [
+            "S",
+            "N"
+          ],
+          "corridor_column_spacing_m": 3.5,
+          "corridor_railing": true,
+          "corridor_open_ends": true
+        },
+        "prompt": "3层南北双侧外廊山地住宅，退进式开敞外廊与老虎窗坡屋顶"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352185.66,
+              3456301.39
+            ],
+            [
+              352205.37,
+              3456321.1
+            ],
+            [
+              352221.12,
+              3456305.35
+            ],
+            [
+              352201.41,
+              3456285.64
+            ],
+            [
+              352185.66,
+              3456301.39
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b7_boutique_hotel_3f",
+        "height": 11.6,
+        "floors": 3,
+        "podium_floors": 1,
+        "landuse": "C1",
+        "building_type": "public",
+        "style_preset": "clean_industrial",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "hotel",
+        "facade_preset": "hk_neon_street",
+        "facade_density": "medium",
+        "design_attrs": {
+          "facade_material": "mat_brick_red"
+        },
+        "custom_sign_texts": [
+          "半山別院",
+          "雲端珈琲"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352147.5,
+              3456299.95
+            ],
+            [
+              352159.29,
+              3456311.74
+            ],
+            [
+              352177.94,
+              3456293.11
+            ],
+            [
+              352166.13,
+              3456281.32
+            ],
+            [
+              352147.5,
+              3456299.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b8_rd_pavilion_3f",
+        "height": 12.0,
+        "floors": 3,
+        "podium_floors": 1,
+        "landuse": "C2",
+        "building_type": "public",
+        "style_preset": "sunny_modern_cbd",
+        "entrance_side": "S",
+        "roof_type": "villa_open_terrace",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "rd_public",
+        "facade_preset": "corporate_landmark",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_brick_red"
+        },
+        "custom_crown_text": "LAB PAVILION"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352100.0,
+              3456297.33
+            ],
+            [
+              352103.13,
+              3456310.63
+            ],
+            [
+              352127.72,
+              3456304.83
+            ],
+            [
+              352124.59,
+              3456291.53
+            ],
+            [
+              352100.0,
+              3456297.33
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b9_villa_gable_2f",
+        "height": 7.0,
+        "floors": 2,
+        "podium_floors": 0,
+        "landuse": "R1",
+        "building_type": "residential",
+        "style_preset": "warm_sunlit_brick",
+        "entrance_side": "S",
+        "roof_type": "pitched_gable",
+        "enable_podium": false,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "historic_street",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_brick_red"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352218.42,
+              3456280.15
+            ],
+            [
+              352238.13,
+              3456299.86
+            ],
+            [
+              352250.64,
+              3456287.37
+            ],
+            [
+              352230.93,
+              3456267.64
+            ],
+            [
+              352218.42,
+              3456280.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "blu_b10_res_tower_6f",
+        "height": 20.5,
+        "floors": 6,
+        "podium_floors": 1,
+        "landuse": "R2",
+        "building_type": "residential",
+        "style_preset": "warm_limestone_culture",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "residential",
+        "facade_preset": "commercial_mall",
+        "facade_density": "low",
+        "design_attrs": {
+          "facade_material": "mat_brick_red"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352155.78,
+              3456258.55
+            ],
+            [
+              352167.93,
+              3456270.7
+            ],
+            [
+              352186.2,
+              3456252.43
+            ],
+            [
+              352174.07,
+              3456240.28
+            ],
+            [
+              352155.78,
+              3456258.55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "yel_y1_zoned_l",
+        "bldg_id": "yel_y1_zoned_l",
+        "zone_id": "south_mall_wing",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 11.4,
+        "floors": 3,
+        "podium_floors": 2,
+        "landuse": "B1",
+        "building_type": "public",
+        "style_preset": "sunny_modern_cbd",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "podium_mode": "integrated_mall",
+        "interior_typology": "office",
+        "facade_preset": "commercial_mall",
+        "facade_density": "medium",
+        "custom_crown_text": "VALLEY PLAZA"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352355.49,
+              3456573.55
+            ],
+            [
+              352382.15,
+              3456573.55
+            ],
+            [
+              352382.15,
+              3456602.23
+            ],
+            [
+              352355.49,
+              3456602.23
+            ],
+            [
+              352355.49,
+              3456573.55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "yel_y1_zoned_l",
+        "bldg_id": "yel_y1_zoned_l",
+        "zone_id": "west_office_tower",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 22.8,
+        "floors": 6,
+        "podium_floors": 2,
+        "landuse": "B1",
+        "building_type": "public",
+        "style_preset": "sunny_modern_cbd",
+        "entrance_side": "S",
+        "roof_type": "flat_modern"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352355.49,
+              3456573.55
+            ],
+            [
+              352369.35,
+              3456573.55
+            ],
+            [
+              352369.35,
+              3456633.31
+            ],
+            [
+              352355.49,
+              3456633.31
+            ],
+            [
+              352355.49,
+              3456573.55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "yel_y2_arcade_3f",
+        "height": 12.0,
+        "floors": 3,
+        "podium_floors": 1,
+        "landuse": "H1",
+        "building_type": "public",
+        "style_preset": "historic_brick",
+        "entrance_side": "S",
+        "roof_type": "hipped_classic",
+        "enable_podium": true,
+        "podium_mode": "retail_strip",
+        "interior_typology": "rd_public",
+        "facade_preset": "hk_neon_street",
+        "facade_density": "medium",
+        "design_attrs": {
+          "facade_material": "mat_concrete_ribbed",
+          "corridor_depth_m": 2.4,
+          "corridor_sides": [
+            "S"
+          ],
+          "corridor_column_spacing_m": 3.8,
+          "corridor_railing": false,
+          "corridor_open_ends": true
+        },
+        "custom_sign_texts": [
+          "騎樓老字號",
+          "山谷百貨"
+        ],
+        "prompt": "3层南向骑楼连廊公共商业建筑，首层退进式开敞柱廊"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352284.21,
+              3456577.87
+            ],
+            [
+              352301.51,
+              3456562.75
+            ],
+            [
+              352323.09,
+              3456567.07
+            ],
+            [
+              352320.93,
+              3456578.59
+            ],
+            [
+              352303.65,
+              3456575.73
+            ],
+            [
+              352290.69,
+              3456585.81
+            ],
+            [
+              352284.21,
+              3456577.87
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "yel_y3_skybridge_twins",
+        "bldg_id": "yel_y3_skybridge_twins",
+        "zone_id": "west_tower",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 24.0,
+        "floors": 6,
+        "podium_floors": 2,
+        "landuse": "B1",
+        "building_type": "public",
+        "style_preset": "sunny_modern_cbd",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "podium_mode": "integrated_mall",
+        "interior_typology": "office",
+        "facade_preset": "corporate_landmark",
+        "facade_density": "medium",
+        "custom_crown_text": "SKYBRIDGE TWIN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352273.41,
+              3456459.09
+            ],
+            [
+              352289.22,
+              3456459.09
+            ],
+            [
+              352289.22,
+              3456494.35
+            ],
+            [
+              352273.41,
+              3456494.35
+            ],
+            [
+              352273.41,
+              3456459.09
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "yel_y3_skybridge_twins",
+        "bldg_id": "yel_y3_skybridge_twins",
+        "zone_id": "east_tower",
+        "zone_kind": "solid",
+        "base_z": 0.0,
+        "height": 20.0,
+        "floors": 5,
+        "podium_floors": 2,
+        "landuse": "B1",
+        "building_type": "public",
+        "style_preset": "sunny_modern_cbd",
+        "entrance_side": "S",
+        "roof_type": "flat_modern"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352301.52,
+              3456459.09
+            ],
+            [
+              352317.33,
+              3456459.09
+            ],
+            [
+              352317.33,
+              3456494.35
+            ],
+            [
+              352301.52,
+              3456494.35
+            ],
+            [
+              352301.52,
+              3456459.09
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "yel_y3_skybridge_twins",
+        "bldg_id": "yel_y3_skybridge_twins",
+        "zone_id": "skybridge_link",
+        "zone_kind": "skybridge",
+        "base_z": 12.0,
+        "height": 16.4,
+        "floors": 1,
+        "landuse": "B1",
+        "building_type": "public",
+        "style_preset": "sunny_modern_cbd",
+        "entrance_side": "S",
+        "roof_type": "flat_modern",
+        "zone_color": "#9CC0D8"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              352288.72,
+              3456467.9
+            ],
+            [
+              352302.02,
+              3456467.9
+            ],
+            [
+              352302.02,
+              3456484.48
+            ],
+            [
+              352288.72,
+              3456484.48
+            ],
+            [
+              352288.72,
+              3456467.9
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

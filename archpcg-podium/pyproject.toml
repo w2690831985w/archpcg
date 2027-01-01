@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archpcg-podium"
+version = "0.1.0"
+description = "Procedural + LLM-assisted lower podium & commercial space generator (street-front retail strips, cafes, restaurants, integrated multi-floor shopping malls with atriums & escalators) built on ArchIR v1.0."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "ArchPCG Contributors" }]
+
+dependencies = [
+    "archpcg-contract>=0.1.0",
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "pydantic>=2.6",
+    "trimesh>=4.4",
+    "shapely>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+archpcg-podium = "archpcg_podium.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

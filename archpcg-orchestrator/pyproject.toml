@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archpcg-orchestrator"
+version = "0.1.0"
+description = "Full-stack DAG orchestrator uniting archproto, archpcg-podium, archpcg-interior, and archpcg-facade"
+requires-python = ">=3.10"
+dependencies = [
+    "archpcg-contract>=0.1.0",
+    "archpcg-facade>=0.1.0",
+    "archpcg-podium>=0.1.0",
+    "archpcg-interior>=0.1.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "trimesh>=4.0",
+]
+
+[project.scripts]
+archpcg-run = "archpcg_orchestrator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

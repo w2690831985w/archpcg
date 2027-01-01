@@ -1,0 +1,86 @@
+spec_version: '1.0'
+project:
+  name: hillside_scaled_diverse
+  climate_zone: hot_summer_cold_winter
+  plan_granularity: hybrid
+inputs:
+  buildings_gis: ./buildings.geojson
+  origin_mode: auto
+archetypes:
+  res_villa_brick:
+    building_type: residential
+    style_preset: warm_sunlit_brick
+    variants: 1
+    prompt: 2-3层等比例放大山地砖石别墅，坡屋顶/老虎窗/四坡顶，部分带开敞前门廊与双侧外廊
+    need_new: ''
+  res_apt_modern:
+    building_type: residential
+    style_preset: warm_limestone_culture
+    variants: 1
+    prompt: 3-6层现代多层住宅公寓，暖米石材立面，可带社区底商与U形围合高低分区
+    need_new: ''
+  pub_mall_office:
+    building_type: public
+    style_preset: sunny_modern_cbd
+    variants: 1
+    prompt: 4-6层商业综合体与甲级写字楼，2层贯通中庭大商场裙房，含L形分区高度与双塔空中连廊
+    need_new: ''
+  pub_hotel_hk:
+    building_type: public
+    style_preset: historic_brick
+    variants: 1
+    prompt: 3-5层精品酒店+沿街底商，港式霓虹悬挑招牌，含双栋空中连廊
+    need_new: ''
+  pub_festive_rd:
+    building_type: public
+    style_preset: warm_limestone_culture
+    variants: 1
+    prompt: 3-5层研发文化公共建筑，露台退台分区，节庆精品立面装饰
+    need_new: ''
+  pub_historic_arcade:
+    building_type: public
+    style_preset: warm_sunlit_brick
+    variants: 1
+    prompt: 2-3层历史街区骑楼/双侧回廊商业建筑，首层开敞退进式柱廊
+    need_new: ''
+rules:
+- match:
+    landuse:
+    - R1
+  archetype: res_villa_brick
+- match:
+    landuse:
+    - R2
+  archetype: res_apt_modern
+- match:
+    landuse:
+    - B1
+  archetype: pub_mall_office
+- match:
+    landuse:
+    - C1
+  archetype: pub_hotel_hk
+- match:
+    landuse:
+    - C2
+  archetype: pub_festive_rd
+- match:
+    landuse:
+    - H1
+  archetype: pub_historic_arcade
+- match:
+    default: true
+  archetype: res_apt_modern
+extensions:
+  export_context: true
+  delegated_slots: {}
+export:
+  out_dir: D:\archpcg\hillside_extracted\exported_diverse_archproto
+  split_strategy: single
+  add_ground: true
+  dedup_textures: true
+  run_acceptance: true
+  export_both_variants: true
+  include_elevator: true
+  place_furniture: true
+  glass_alpha: 0.18
